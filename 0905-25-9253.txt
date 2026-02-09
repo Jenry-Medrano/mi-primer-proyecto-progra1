@@ -1,0 +1,3 @@
+1. Aprendí el flujo de trabajo básico con Git y GitHub, usando commits, ramas y merges.
+2. Trabajé de forma individual, pero comprendí cómo se pueden generar conflictos y cómo resolverlos.
+3. Git permite controlar versiones, trabajar en equipo y evitar perder código.
